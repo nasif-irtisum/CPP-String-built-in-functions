@@ -1,4 +1,4 @@
-**String built-in functions:**
+# String built-in functions:
 
 1. **Capacity**  
    1. s.size() \-\> returns the size of the string.  
